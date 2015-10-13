@@ -1,1 +1,1 @@
-[Materials Directory](https://github.com/CS262f-TheFantasticFive/ClimbingLog/materials)
+[Materials Directory](ClimbingLog/materials)
