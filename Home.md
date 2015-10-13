@@ -1,1 +1,1 @@
-[Materials Directory](../ClimbingLog/materials)
+[Materials Directory](../materials)
