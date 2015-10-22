@@ -1,0 +1,18 @@
+# URPS
+## Usability
+The app's UI should be easy to understand - a new user should be able to go wherever s/he needs within 3 minutes of using the app
+
+When a user wishes to log a climb, it should take him no more than 2 minutes; that is, the UI for our logging form should be easily navigable and intuitive.
+
+Button presses should feel responsive on user input.
+
+A help page, found via hamburger menu, will explain the basic functions of the app to a new user.
+## Reliability
+Errors do not crash the application. Instead, a bug report is logged and the app continues to run as if the bug had not occurred. 
+## Perfomance
+Submitting a log of a climb, as well as all other button presses, should take no more than 2 seconds to execute.
+
+In the interest of not using much of the user's memory, logs will be stored in our database, and access to them (via stats page) won't take more than 3 to 4 seconds.
+## Supportability
+Users' bug reports are responded to within 48 hours.
+Other issues that user may have, such as suggestions or questions, are sent to the developers via email and are also responded to within 48 hours.
