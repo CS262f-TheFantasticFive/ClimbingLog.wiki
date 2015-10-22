@@ -8,7 +8,7 @@ Button presses should feel responsive on user input.
 
 A help page, found via hamburger menu, will explain the basic functions of the app to a new user.
 ## Reliability
-Errors do not crash the application. Instead, a bug report is logged and the app continues to run as if the bug had not occurred. 
+Errors do not crash the application. Instead, a bug report is logged and the app continues to run as if the bug had not occurred. If this is not possible, the app will tell the user it has to shut down, and then do so gracefully; that is, it will not lock for 10 seconds and suddenly close after an error occurs.
 ## Perfomance
 Submitting a log of a climb, as well as all other button presses, should take no more than 2 seconds to execute.
 
