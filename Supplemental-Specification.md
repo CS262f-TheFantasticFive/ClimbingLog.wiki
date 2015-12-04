@@ -1,4 +1,3 @@
-# URPS
 ## Usability
 The app's UI shall be easy to understand - a new user shall be able to go wherever she/he needs within 2 minutes of starting the app.
 
