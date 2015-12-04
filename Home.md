@@ -1,4 +1,4 @@
-# On Belay
+# On Belay, a personal climbing log app
 
 ##  Vision Statement
 In the climbing community, there is a large focus on being able to connect with others and see how they have climbed. This desire ranges from the climbers at the local Calvin wall to the global climbing community from Red River to Yosemite. Our Climbing Log App will give users the ability to log when they have climbed, which routes they took (or just their favorite), and where they are currently climbing. It will also give them the ability to see their friends' climbing logs.
