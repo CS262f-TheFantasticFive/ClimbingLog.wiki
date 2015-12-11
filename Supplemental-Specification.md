@@ -13,7 +13,7 @@ Errors shall not crash the application. Instead, a bug report shall be logged an
 ## Perfomance
 Submitting a log of a climb, as well as all other button presses, shall take no more than 2 seconds to execute.
 
-In the interest of not using much of the user's memory, logs shall be stored in our database, and access to them (via profile page) shall not take more than 3 to 4 seconds.
+In the interest of not using much of the user's memory, logs shall be stored in our database, and access to them (via profile and routes page) shall not take more than 3 to 4 seconds.
 
 ## Supportability
 Users' bug reports shall be responded to within 48 hours.
